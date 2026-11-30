@@ -5,38 +5,95 @@ function Proyectos(){
     return(
         <Box sx={{padding:'1% 1% 0 1%'}}>
             <Container maxWidth='xl' disableGutters sx={{display:'flex'/*, justifyContent:'space-between'*/, padding:0}}>
-                <Box sx={{justifyContent:'center', alignItems:'center', border:'solid 1px black', width:'100%', padding:'1%'}}>
+                <Box sx={{justifyContent:'center', alignItems:'center', border:'solid 1px black', width:'100%', padding:'1%', backgroundColor:'#f8ecfd'}}>
                     <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem', paddingBottom:'1%'}}>
                         <LaptopOutlinedIcon sx={{color:'#8a66b6'}}/>
                         {' '}Proyectos
                     </Typography>
                     <Grid container rowSpacing={1} columnSpacing={1}>
-                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%'}}>
-                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain'}}></Box>
+                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#f7e3ff'}}>
+                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain', borderRadius:'10px'}}></Box>
                             <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
-                                <Typography>Pokedex interactiva</Typography>
-                                <Typography>Aplicacion web que consulta la API de Pokemon y muestra informacion de los pokemon de forma dinamica y atractiva</Typography>
+                                <Stack direction="row" spacing={1}>
+                                    <Chip label='Web' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
+                                    <Chip label='Escolar' sx={{backgroundColor:'#ffb3d6', color:'#3e2e66', fontWeight:'bold'}} />
+                                </Stack>
+                                <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem'}}>
+                                    Pokedex interactiva
+                                </Typography>
+                                <Typography sx={{color:'#3e2e66'}}>
+                                    Aplicacion web que consulta la API de Pokemon y muestra informacion de los pokemon de forma dinamica y atractiva
+                                </Typography>
+                                <Stack direction="row" spacing={1}>
+                                    <Chip label='HTML' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                    <Chip label='CSS' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                    <Chip label='JavaScript' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                </Stack>
                             </Box>
                         </Grid>
-                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%'}}>
-                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain'}}></Box>
+
+                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#f7e3ff'}}>
+                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain', borderRadius:'10px'}}></Box>
                             <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
-                                <Typography>Pokedex interactiva</Typography>
-                                <Typography>Aplicacion web que consulta la API de Pokemon y muestra informacion de los pokemon de forma dinamica y atractiva</Typography>
+                                <Stack direction="row" spacing={1}>
+                                    <Chip label='Web' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
+                                    <Chip label='Bases de datos' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
+                                    <Chip label='Escolar' sx={{backgroundColor:'#ffb3d6', color:'#3e2e66', fontWeight:'bold'}} />
+                                </Stack>
+                                <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem'}}>
+                                    Registro de vehiculos
+                                </Typography>
+                                <Typography sx={{color:'#3e2e66'}}>
+                                    Sistema web para registrar, consultar y gestionar la informacion de vehiculos, con operaciones basicas en base de datos
+                                </Typography>
+                                <Stack direction="row" spacing={1}>
+                                    <Chip label='PHP' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                    <Chip label='MySQL' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                    <Chip label='HTML' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                    <Chip label='CSS' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                </Stack>
                             </Box>
                         </Grid>
-                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%'}}>
-                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain'}}></Box>
+
+                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#f7e3ff'}}>
+                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain', borderRadius:'10px'}}></Box>
                             <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
-                                <Typography>Pokedex interactiva</Typography>
-                                <Typography>Aplicacion web que consulta la API de Pokemon y muestra informacion de los pokemon de forma dinamica y atractiva</Typography>
+                                <Stack direction="row" spacing={1}>
+                                    <Chip label='Web' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
+                                    <Chip label='Escolar' sx={{backgroundColor:'#ffb3d6', color:'#3e2e66', fontWeight:'bold'}} />
+                                </Stack>
+                                <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem'}}>
+                                    Portafolio personal
+                                </Typography>
+                                <Typography sx={{color:'#3e2e66'}}>
+                                    Sitio web donde presento mis proyectos, habilidades y forma de contactarme, con un diseño simple y agradable
+                                </Typography>
+                                <Stack direction="row" spacing={1}>
+                                    <Chip label='React' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                    <Chip label='MUI' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                    <Chip label='JavaScript' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                </Stack>
                             </Box>
                         </Grid>
-                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%'}}>
-                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain'}}></Box>
+
+                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#f7e3ff'}}>
+                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain', borderRadius:'10px'}}></Box>
                             <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
-                                <Typography>Pokedex interactiva</Typography>
-                                <Typography>Aplicacion web que consulta la API de Pokemon y muestra informacion de los pokemon de forma dinamica y atractiva</Typography>
+                                <Stack direction="row" spacing={1}>
+                                    <Chip label='Servidor' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
+                                    <Chip label='Escolar' sx={{backgroundColor:'#ffb3d6', color:'#3e2e66', fontWeight:'bold'}} />
+                                </Stack>
+                                <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem'}}>
+                                    Servidor Ubuntu
+                                </Typography>
+                                <Typography sx={{color:'#3e2e66'}}>
+                                    Configuracion basica de un servidor en Ubuntu para practicas de administracion de sistemas y servidores
+                                </Typography>
+                                <Stack direction="row" spacing={1}>
+                                    <Chip label='Linux' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                    <Chip label='Ubuntu' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                    <Chip label='VM' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                </Stack>
                             </Box>
                         </Grid>
                     </Grid>
