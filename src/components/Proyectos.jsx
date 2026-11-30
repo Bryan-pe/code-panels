@@ -11,17 +11,33 @@ function Proyectos(){
                         {' '}Proyectos
                     </Typography>
                     <Grid container rowSpacing={1} columnSpacing={1}>
-                        <Grid size={6} sx={{border:'solid 1px black'}}>
-                            hola
+                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%'}}>
+                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain'}}></Box>
+                            <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
+                                <Typography>Pokedex interactiva</Typography>
+                                <Typography>Aplicacion web que consulta la API de Pokemon y muestra informacion de los pokemon de forma dinamica y atractiva</Typography>
+                            </Box>
                         </Grid>
-                        <Grid size={6} sx={{border:'solid 1px black'}}>
-                            hola
+                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%'}}>
+                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain'}}></Box>
+                            <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
+                                <Typography>Pokedex interactiva</Typography>
+                                <Typography>Aplicacion web que consulta la API de Pokemon y muestra informacion de los pokemon de forma dinamica y atractiva</Typography>
+                            </Box>
                         </Grid>
-                        <Grid size={6} sx={{border:'solid 1px black'}}>
-                            hola
+                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%'}}>
+                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain'}}></Box>
+                            <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
+                                <Typography>Pokedex interactiva</Typography>
+                                <Typography>Aplicacion web que consulta la API de Pokemon y muestra informacion de los pokemon de forma dinamica y atractiva</Typography>
+                            </Box>
                         </Grid>
-                        <Grid size={6} sx={{border:'solid 1px black'}}>
-                            hola
+                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%'}}>
+                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain'}}></Box>
+                            <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
+                                <Typography>Pokedex interactiva</Typography>
+                                <Typography>Aplicacion web que consulta la API de Pokemon y muestra informacion de los pokemon de forma dinamica y atractiva</Typography>
+                            </Box>
                         </Grid>
                     </Grid>
                 </Box>
