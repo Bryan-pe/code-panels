@@ -1,6 +1,7 @@
 import {Box, Typography, Container, Grid, Chip, Stack} from "@mui/material"
 import MailOutlinedIcon from '@mui/icons-material/MailOutlined';
 import SendOutlinedIcon from '@mui/icons-material/SendOutlined';
+import GitHubIcon from '@mui/icons-material/GitHub';
 
 function Contacto(){
     return(
@@ -30,7 +31,7 @@ function Contacto(){
                         </Box>
                     </Box>
                     <Box sx={{border:'solid 1px black', borderRadius:5, padding:'1% 5% 1% 5%', display:'flex', alignItems:'center', backgroundColor:'#efddf8'}}>
-                        <MailOutlinedIcon sx={{color:'#8a66b6', fontSize:'2rem'}}/>
+                        <GitHubIcon sx={{color:'#8a66b6', fontSize:'2rem'}}/>
                         <Box sx={{paddingLeft:'3%'}}>
                             <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
                                 GitHub
