@@ -1,5 +1,9 @@
 import {Box, Typography, Container, Grid, Chip, Stack} from "@mui/material"
 import SettingsOutlinedIcon from '@mui/icons-material/SettingsOutlined';
+import MonitorOutlinedIcon from '@mui/icons-material/MonitorOutlined';
+import StorageOutlinedIcon from '@mui/icons-material/StorageOutlined';
+import DnsOutlinedIcon from '@mui/icons-material/DnsOutlined';
+import BuildOutlinedIcon from '@mui/icons-material/BuildOutlined';
 
 function Habilidades(){
     return(
@@ -10,7 +14,65 @@ function Habilidades(){
                         <SettingsOutlinedIcon sx={{color:'#8a66b6'}}/>
                         {' '}Habilidades
                     </Typography>
-                    
+                    <Box sx={{display:'flex', gap:'1%'}}>
+                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex'}}>
+                            {/*
+                                <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem', paddingBottom:'1%'}}>
+                                    <MonitorOutlinedIcon sx={{color:'#8a66b6'}}/>
+                                    {' '}Frontend
+                                </Typography>
+                            */}
+                            <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
+                                <Box component="img" src="/html.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
+                                <Typography>HTML</Typography>
+                            </Box>
+                            <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
+                                <Box component="img" src="/css.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
+                                <Typography>CSS</Typography>
+                            </Box>
+                            <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
+                                <Box component="img" src="/javascript.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
+                                <Typography>JavaScript</Typography>
+                            </Box>
+                        </Box>
+
+                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex'}}>
+                            <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
+                                <Box component="img" src="/php.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
+                                <Typography>PHP</Typography>
+                            </Box>
+                            <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
+                                <Box component="img" src="/node_js.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
+                                <Typography>Node.js</Typography>
+                            </Box>
+                        </Box>
+
+                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex'}}>
+                            <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
+                                <Box component="img" src="/mysql.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
+                                <Typography>MySQL</Typography>
+                            </Box>
+                            <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
+                                <Box component="img" src="/sqlite.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
+                                <Typography>SQLite</Typography>
+                            </Box>
+                        </Box>
+
+                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex'}}>
+                            <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
+                                <Box component="img" src="/git.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
+                                <Typography>Git</Typography>
+                            </Box>
+                            <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
+                                <Box component="img" src="/github.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
+                                <Typography>GitHub</Typography>
+                            </Box>
+                            <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
+                                <Box component="img" src="/vs_code.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
+                                <Typography>VS Code</Typography>
+                            </Box>
+                        </Box>
+                    </Box>
                 </Box>
             </Container>
         </Box>

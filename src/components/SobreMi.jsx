@@ -8,7 +8,7 @@ function SobreMi(){
     return(
         <Box sx={{padding:'1% 1% 0 1%'}}>
             <Container maxWidth='xl' disableGutters sx={{display:'flex', justifyContent:'space-between', padding:0}}>
-                <Box sx={{justifyContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:'40%', width:'100%', padding:'1%', backgroundColor:'#f7e3ff'}}>
+                <Box sx={{justifyContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:'40%', width:'100%', padding:'1%', backgroundColor:'#f8ecfd'}}>
                     <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem'}}>
                         <PersonOutlinedIcon sx={{color:'#8a66b6'}}/>
                         {' '}Sobre mí
@@ -19,18 +19,18 @@ function SobreMi(){
                             de software con enfoque practico, funcional y con buen diseño.
                     </Typography>
                 </Box>
-                <Box sx={{display:"flex", justifyContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:'59%', width:'100%', padding:'1%', backgroundColor:'#f8ecfd'}}>
-                    <Box sx={{display:"flex", flexDirection:'column', justifyContent:'center', alignItems:'center', textAlign:'center', border:'solid 1px black', width:'100%', height:'100%', backgroundColor:'#f7e3ff', marginRight:'1%', padding:'1%'}}>
+                <Box sx={{display:"flex", justifyContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:'59%', width:'100%', padding:'1%', backgroundColor:'#f8ecfd', gap:'1%'}}>
+                    <Box sx={{display:"flex", flexDirection:'column', justifyContent:'center', alignItems:'center', textAlign:'center', border:'solid 1px black', width:'100%', height:'100%', padding:'1%'}}>
                         <SchoolOutlinedIcon sx={{color:'#8a66b6', fontSize:'3rem'}}/>
                         <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>Estudiante</Typography>
                         <Typography sx={{color:'#3e2e66'}}>En formacion y con ganas de crecer</Typography>
                     </Box>
-                    <Box sx={{display:"flex", flexDirection:'column', justifyContent:'center', alignItems:'center', textAlign:'center', border:'solid 1px black', width:'100%', height:'100%', backgroundColor:'#f7e3ff', padding:'1%'}}>
+                    <Box sx={{display:"flex", flexDirection:'column', justifyContent:'center', alignItems:'center', textAlign:'center', border:'solid 1px black', width:'100%', height:'100%', padding:'1%'}}>
                         <CodeOutlinedIcon sx={{color:'#8a66b6', fontSize:'3rem'}}/>
                         <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>Desarrollo web</Typography>
                         <Typography sx={{color:'#3e2e66'}}>Creacion de aplicaciones web modernas</Typography>
                     </Box>
-                    <Box sx={{display:"flex", flexDirection:'column', justifyContent:'center', alignItems:'center', textAlign:'center', border:'solid 1px black', width:'100%', height:'100%', backgroundColor:'#f7e3ff', marginLeft:'1%', padding:'1%'}}>
+                    <Box sx={{display:"flex", flexDirection:'column', justifyContent:'center', alignItems:'center', textAlign:'center', border:'solid 1px black', width:'100%', height:'100%', padding:'1%'}}>
                         <TrendingUpOutlinedIcon sx={{color:'#8a66b6', fontSize:'3rem'}}/>
                         <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>Aprendizaje continuo</Typography>
                         <Typography sx={{color:'#3e2e66'}}>Siempre explorando nuevas herramientas y tecnologias</Typography>

@@ -11,7 +11,7 @@ function Proyectos(){
                         {' '}Proyectos
                     </Typography>
                     <Grid container rowSpacing={1} columnSpacing={1}>
-                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#f7e3ff'}}>
+                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%'}}>
                             <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain', borderRadius:'10px'}}></Box>
                             <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
                                 <Stack direction="row" spacing={1}>
@@ -32,7 +32,7 @@ function Proyectos(){
                             </Box>
                         </Grid>
 
-                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#f7e3ff'}}>
+                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%'}}>
                             <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain', borderRadius:'10px'}}></Box>
                             <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
                                 <Stack direction="row" spacing={1}>
@@ -55,7 +55,7 @@ function Proyectos(){
                             </Box>
                         </Grid>
 
-                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#f7e3ff'}}>
+                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%'}}>
                             <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain', borderRadius:'10px'}}></Box>
                             <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
                                 <Stack direction="row" spacing={1}>
@@ -76,7 +76,7 @@ function Proyectos(){
                             </Box>
                         </Grid>
 
-                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#f7e3ff'}}>
+                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%'}}>
                             <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain', borderRadius:'10px'}}></Box>
                             <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
                                 <Stack direction="row" spacing={1}>
