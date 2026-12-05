@@ -11,10 +11,10 @@ function Proyectos(){
                         {' '}Proyectos
                     </Typography>
                     <Grid container rowSpacing={1} columnSpacing={1}>
-                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%'}}>
-                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain', borderRadius:'10px'}}></Box>
+                        <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
+                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
                             <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
-                                <Stack direction="row" spacing={1}>
+                                <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                     <Chip label='Web' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
                                     <Chip label='Escolar' sx={{backgroundColor:'#ffb3d6', color:'#3e2e66', fontWeight:'bold'}} />
                                 </Stack>
@@ -24,7 +24,7 @@ function Proyectos(){
                                 <Typography sx={{color:'#3e2e66'}}>
                                     Aplicacion web que consulta la API de Pokemon y muestra informacion de los pokemon de forma dinamica y atractiva
                                 </Typography>
-                                <Stack direction="row" spacing={1}>
+                                <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                     <Chip label='HTML' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
                                     <Chip label='CSS' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
                                     <Chip label='JavaScript' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
@@ -32,10 +32,10 @@ function Proyectos(){
                             </Box>
                         </Grid>
 
-                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%'}}>
-                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain', borderRadius:'10px'}}></Box>
+                        <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
+                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
                             <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
-                                <Stack direction="row" spacing={1}>
+                                <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                     <Chip label='Web' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
                                     <Chip label='Bases de datos' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
                                     <Chip label='Escolar' sx={{backgroundColor:'#ffb3d6', color:'#3e2e66', fontWeight:'bold'}} />
@@ -46,7 +46,7 @@ function Proyectos(){
                                 <Typography sx={{color:'#3e2e66'}}>
                                     Sistema web para registrar, consultar y gestionar la informacion de vehiculos, con operaciones basicas en base de datos
                                 </Typography>
-                                <Stack direction="row" spacing={1}>
+                                <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                     <Chip label='PHP' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
                                     <Chip label='MySQL' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
                                     <Chip label='HTML' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
@@ -55,10 +55,10 @@ function Proyectos(){
                             </Box>
                         </Grid>
 
-                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%'}}>
-                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain', borderRadius:'10px'}}></Box>
+                        <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
+                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
                             <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
-                                <Stack direction="row" spacing={1}>
+                                <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                     <Chip label='Web' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
                                     <Chip label='Escolar' sx={{backgroundColor:'#ffb3d6', color:'#3e2e66', fontWeight:'bold'}} />
                                 </Stack>
@@ -68,7 +68,7 @@ function Proyectos(){
                                 <Typography sx={{color:'#3e2e66'}}>
                                     Sitio web donde presento mis proyectos, habilidades y forma de contactarme, con un diseño simple y agradable
                                 </Typography>
-                                <Stack direction="row" spacing={1}>
+                                <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                     <Chip label='React' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
                                     <Chip label='MUI' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
                                     <Chip label='JavaScript' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
@@ -76,10 +76,10 @@ function Proyectos(){
                             </Box>
                         </Grid>
 
-                        <Grid size={6} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%'}}>
-                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:200, height:200, objectFit:'contain', borderRadius:'10px'}}></Box>
+                        <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
+                            <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
                             <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
-                                <Stack direction="row" spacing={1}>
+                                <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                     <Chip label='Servidor' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
                                     <Chip label='Escolar' sx={{backgroundColor:'#ffb3d6', color:'#3e2e66', fontWeight:'bold'}} />
                                 </Stack>
@@ -89,7 +89,7 @@ function Proyectos(){
                                 <Typography sx={{color:'#3e2e66'}}>
                                     Configuracion basica de un servidor en Ubuntu para practicas de administracion de sistemas y servidores
                                 </Typography>
-                                <Stack direction="row" spacing={1}>
+                                <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                     <Chip label='Linux' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
                                     <Chip label='Ubuntu' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
                                     <Chip label='VM' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />

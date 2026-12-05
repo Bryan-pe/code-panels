@@ -12,7 +12,7 @@ function Navbar(){
                         </Typography>
                     </Box>
                     {/* navegacion */}
-                    <Box sx={{display: 'flex', alignItems: 'center', gap: 1}}>
+                    <Box sx={{display: 'flex', flexWrap:'wrap', alignItems: 'center', gap: 1}}>
                         <Button component={Link} to="/" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Inicio</Button>
                         <Button component={Link} to="/SobreMi" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Sobre mi</Button>
                         <Button component={Link} to="/Proyectos" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Proyectos</Button>

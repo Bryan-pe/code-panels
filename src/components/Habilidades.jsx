@@ -14,14 +14,8 @@ function Habilidades(){
                         <SettingsOutlinedIcon sx={{color:'#8a66b6'}}/>
                         {' '}Habilidades
                     </Typography>
-                    <Box sx={{display:'flex', gap:'1%'}}>
-                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex', backgroundColor:'#efddf8'}}>
-                            {/*
-                                <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem', paddingBottom:'1%'}}>
-                                    <MonitorOutlinedIcon sx={{color:'#8a66b6'}}/>
-                                    {' '}Frontend
-                                </Typography>
-                            */}
+                    <Box sx={{display:{xs:'block' ,md:'flex'}, gap:'1%'}}>
+                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex', backgroundColor:'#efddf8', marginBottom:{xs:'1%' ,md:'0'}}}>
                             <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                 <Box component="img" src="/html.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
                                 <Typography sx={{color:'#3e2e66'}}>HTML</Typography>
@@ -36,7 +30,7 @@ function Habilidades(){
                             </Box>
                         </Box>
 
-                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex', backgroundColor:'#efddf8'}}>
+                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex', backgroundColor:'#efddf8', marginBottom:{xs:'1%' ,md:'0'}}}>
                             <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                 <Box component="img" src="/php.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
                                 <Typography sx={{color:'#3e2e66'}}>PHP</Typography>
@@ -47,7 +41,7 @@ function Habilidades(){
                             </Box>
                         </Box>
 
-                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex', backgroundColor:'#efddf8'}}>
+                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex', backgroundColor:'#efddf8', marginBottom:{xs:'1%' ,md:'0'}}}>
                             <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                 <Box component="img" src="/mysql.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
                                 <Typography sx={{color:'#3e2e66'}}>MySQL</Typography>
@@ -69,7 +63,7 @@ function Habilidades(){
                             </Box>
                             <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                 <Box component="img" src="/vs_code.png" alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
-                                <Typography sx={{color:'#3e2e66'}}>VS Code</Typography>
+                                <Typography sx={{color:'#3e2e66'}}>VS</Typography>
                             </Box>
                         </Box>
                     </Box>

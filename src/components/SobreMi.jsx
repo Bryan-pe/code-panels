@@ -7,8 +7,8 @@ import PersonOutlinedIcon from '@mui/icons-material/PersonOutlined';
 function SobreMi(){
     return(
         <Box sx={{padding:'1% 1% 0 1%'}}>
-            <Container maxWidth='xl' disableGutters sx={{display:'flex', justifyContent:'space-between', padding:0}}>
-                <Box sx={{justifyContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:'40%', width:'100%', padding:'1%', backgroundColor:'#efddf8'}}>
+            <Container maxWidth='xl' disableGutters sx={{display:'flex', flexDirection:{xs:'column', md:'row'}, justifyContent:'space-between', padding:0}}>
+                <Box sx={{justifyContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:{xs:'100%' ,md:'40%'}, width:'100%', padding:'1%', marginBottom:{xs:'1%' ,md:'0'}, backgroundColor:'#efddf8'}}>
                     <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem'}}>
                         <PersonOutlinedIcon sx={{color:'#8a66b6'}}/>
                         {' '}Sobre mí
@@ -19,7 +19,7 @@ function SobreMi(){
                             de software con enfoque practico, funcional y con buen diseño.
                     </Typography>
                 </Box>
-                <Box sx={{display:"flex", justifyContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:'59%', width:'100%', padding:'1%', backgroundColor:'#f8ecfd', gap:'1%'}}>
+                <Box sx={{display:"flex", justifyContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:{xs:'100%' ,md:'59%'}, width:'100%', padding:'1%', backgroundColor:'#f8ecfd', gap:'1%'}}>
                     <Box sx={{display:"flex", flexDirection:'column', justifyContent:'center', alignItems:'center', textAlign:'center', border:'solid 1px black', width:'100%', height:'100%', padding:'1%'}}>
                         <SchoolOutlinedIcon sx={{color:'#8a66b6', fontSize:'3rem'}}/>
                         <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>Estudiante</Typography>
