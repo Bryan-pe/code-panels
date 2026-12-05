@@ -1,4 +1,4 @@
-import {Box, Typography, Container, Grid, Chip, Stack} from "@mui/material"
+import {Box, Typography, Container} from "@mui/material"
 
 function Footer(){
     return(

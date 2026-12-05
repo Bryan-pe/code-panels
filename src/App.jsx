@@ -5,7 +5,6 @@ import SobreMi from './pages/SobreMi'
 import Proyectos from './pages/Proyectos'
 import Habilidades from './pages/Habilidades'
 import Contacto from './pages/Contacto'
-import Test from './pages/Testeo'
 
 function App() {
   	return (
@@ -16,7 +15,6 @@ function App() {
 				<Route path="/Proyectos" element={<Proyectos />} />
 				<Route path="/Habilidades" element={<Habilidades />} />
 				<Route path="/Contacto" element={<Contacto />} />
-				<Route path="/Test" element={<Test />} />
 			</Routes>
 		</BrowserRouter>
   	)

@@ -18,8 +18,6 @@ function Navbar(){
                         <Button component={Link} to="/Proyectos" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Proyectos</Button>
                         <Button component={Link} to="/Habilidades" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Habilidades</Button>
                         <Button component={Link} to="/Contacto" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Contacto</Button>
-                        {/*test*/}
-                        {/*<Button component={Link} to="/TEST" sx={{color: '#fff'}}>TEST</Button>*/}
                     </Box>
                 </Toolbar>
             </Container>
