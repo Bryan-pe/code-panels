@@ -1,5 +1,6 @@
 import Navbar from "../components/Navbar"
 
+import Contacto from "../components/Contacto"
 import Footer from "../components/Footer"
 
 function Habilidades() {
@@ -7,6 +8,7 @@ function Habilidades() {
         <>
             <Navbar />
 
+            <Contacto />
             <Footer />
         </>
     )

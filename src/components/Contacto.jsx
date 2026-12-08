@@ -2,20 +2,21 @@ import {Box, Typography, Container, Stack, TextField, Button} from "@mui/materia
 import MailOutlinedIcon from '@mui/icons-material/MailOutlined';
 import SendOutlinedIcon from '@mui/icons-material/SendOutlined';
 import GitHubIcon from '@mui/icons-material/GitHub';
+import {Link} from 'react-router-dom'
 
 function Contacto(){
     return(
         <Box sx={{padding:'1%'}}>
             <Container maxWidth='xl' disableGutters sx={{display:'flex'/*, justifyContent:'space-between'*/, padding:0}}>
-                <Box sx={{justifyContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:'40%', width:'100%', padding:'1%', backgroundColor:'#f8ecfd'}}>
-                    <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem'}}>
+                <Box id="Contacto" sx={{justifyContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:'40%', width:'100%', padding:'1%', backgroundColor:'#f8ecfd'}}>
+                    <Typography component={Link} to="/Contacto" sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem', textDecoration:'none'}}>
                         <MailOutlinedIcon sx={{color:'#8a66b6'}}/>
                         {' '}Contacto
                     </Typography>
                     <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem'}}>
                         ¡Hablemos!
                     </Typography>
-                    <Typography sx={{color:'#3e2e66'}}>
+                    <Typography sx={{color:'#3e2e66', paddingBottom:'1%'}}>
                         Si tienes una idea, propuesta o simplemente quieres saludar, no dudes en escribirme.
                             ¡Me encantara colaborar y seguir aprendiendo junto a mas personas!
                     </Typography>

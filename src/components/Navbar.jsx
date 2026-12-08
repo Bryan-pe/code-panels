@@ -1,9 +1,9 @@
 import {AppBar, Box, Button, Toolbar, Typography, Container} from "@mui/material"
-import { Link } from "react-router-dom";
+import {Link} from "react-router-dom";
 
 function Navbar(){
     return(
-        <AppBar position="static" elevation={0} sx={{backgroundColor:'#8a66b6', color: '#fff'}}>
+        <AppBar position="sticky" elevation={0} sx={{backgroundColor:'#8a66b6', color: '#fff'}}>
             <Container maxWidth='xl'>
                 <Toolbar disableGutters>
                     <Box sx={{display: "flex", alignItems: 'center', justifyContent: 'space-between', flexGrow: 1, gap: 1}}>{/* logo */}
@@ -17,7 +17,7 @@ function Navbar(){
                         <Button component={Link} to="/SobreMi" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Sobre mi</Button>
                         <Button component={Link} to="/Proyectos" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Proyectos</Button>
                         <Button component={Link} to="/Habilidades" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Habilidades</Button>
-                        <Button component={Link} to="/Contacto" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Contacto</Button>
+                        <Button href="#Contacto" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Contacto</Button>
                     </Box>
                 </Toolbar>
             </Container>

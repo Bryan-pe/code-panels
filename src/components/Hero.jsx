@@ -1,5 +1,6 @@
 import {Box, Button, Typography, Container} from "@mui/material"
 import MailOutlinedIcon from '@mui/icons-material/MailOutlined';
+import {Link} from "react-router-dom";
 
 function Navbar(){
     return(
@@ -13,8 +14,8 @@ function Navbar(){
                         Estudiante de desarrollo de software, apasionado por la tecnologia, la creacion de aplicaciones web y el aprendizaje constante.
                     </Typography>
                     <Box sx={{display:{xs:'block' ,md:'flex'}, gap:2}}>
-                        <Button sx={{backgroundColor:'#8a66b6', color:'white', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}, marginBottom:{xs:'10px' ,md:'0'}, marginRight:{xs:'10px' ,md:'0'}}}>Ver proyectos</Button>
-                        <Button sx={{backgroundColor:'#f8ecfd', color:'black', border:'solid 1px', borderRadius:4, "&:hover":{backgroundColor:'#ebebeb'}, marginBottom:{xs:'10px' ,md:'0'}}}>
+                        <Button component={Link} to="/Proyectos" sx={{backgroundColor:'#8a66b6', color:'white', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}, marginBottom:{xs:'10px' ,md:'0'}, marginRight:{xs:'10px' ,md:'0'}}}>Ver proyectos</Button>
+                        <Button href="#Contacto" sx={{backgroundColor:'#f8ecfd', color:'black', border:'solid 1px', borderRadius:4, "&:hover":{backgroundColor:'#ebebeb'}, marginBottom:{xs:'10px' ,md:'0'}}}>
                             <MailOutlinedIcon sx={{color:'#6550a0'}}/> 
                             Contactame
                         </Button>

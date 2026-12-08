@@ -1,5 +1,6 @@
 import Navbar from "../components/Navbar"
 
+import Contacto from "../components/Contacto"
 import Footer from "../components/Footer"
 
 function SobreMi() {
@@ -7,6 +8,7 @@ function SobreMi() {
         <>
             <Navbar />
 
+            <Contacto />
             <Footer />
         </>
     )

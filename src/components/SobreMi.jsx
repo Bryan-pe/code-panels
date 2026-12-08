@@ -3,13 +3,14 @@ import SchoolOutlinedIcon from '@mui/icons-material/SchoolOutlined';
 import CodeOutlinedIcon from '@mui/icons-material/CodeOutlined';
 import TrendingUpOutlinedIcon from '@mui/icons-material/TrendingUpOutlined';
 import PersonOutlinedIcon from '@mui/icons-material/PersonOutlined';
+import {Link} from 'react-router-dom'
 
 function SobreMi(){
     return(
         <Box sx={{padding:'1% 1% 0 1%'}}>
             <Container maxWidth='xl' disableGutters sx={{display:'flex', flexDirection:{xs:'column', md:'row'}, justifyContent:'space-between', padding:0}}>
                 <Box sx={{justifyContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:{xs:'100%' ,md:'40%'}, width:'100%', padding:'1%', marginBottom:{xs:'1%' ,md:'0'}, backgroundColor:'#efddf8'}}>
-                    <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem'}}>
+                    <Typography component={Link} to="/SobreMi" sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem', textDecoration:'none'}}>
                         <PersonOutlinedIcon sx={{color:'#8a66b6'}}/>
                         {' '}Sobre mí
                     </Typography>
