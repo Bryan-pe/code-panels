@@ -2,7 +2,7 @@ import {Box, Button, Typography, Container} from "@mui/material"
 import MailOutlinedIcon from '@mui/icons-material/MailOutlined';
 import {Link} from "react-router-dom";
 
-function Navbar(){
+function Hero(){
     return(
         <Box sx={{padding:'1% 1% 0 1%'}}>
             <Container maxWidth='xl' sx={{backgroundImage:"url('/banner.png')", backgroundSize:'cover', backgroundPosition:'center', width:'100%', height:'auto', padding:0, border:'solid 1px black'}}>
@@ -26,4 +26,4 @@ function Navbar(){
     )
 }
 
-export default Navbar
+export default Hero

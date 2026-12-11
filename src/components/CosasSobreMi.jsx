@@ -1,7 +1,6 @@
-import {Box, Button, Typography, Container, Grid} from "@mui/material"
-import {Link} from 'react-router-dom'
+import {Box, Typography, Container, Grid} from "@mui/material"
 
-function SobreMi(){
+function CosasSobreMi(){
     return(
         <Box sx={{padding:'1% 1% 0 1%'}}>
             <Container maxWidth='xl' disableGutters sx={{display:'flex', flexDirection:{xs:'column', md:'row'}, justifyContent:'space-between', padding:0}}>
@@ -64,4 +63,4 @@ function SobreMi(){
     )
 }
 
-export default SobreMi
+export default CosasSobreMi

@@ -1,6 +1,6 @@
 import Navbar from "../components/Navbar"
-
-import ProyectosDes from "../components/Proyectos"
+import Hero from "../components/HeroProyectos"
+import MisProyectos from "../components/MisProyectos"
 import Contacto from "../components/Contacto"
 import Footer from "../components/Footer"
 
@@ -8,8 +8,8 @@ function Proyectos() {
     return (
         <>
             <Navbar />
-
-            <ProyectosDes />
+            <Hero />
+            <MisProyectos />
             <Contacto />
             <Footer />
         </>

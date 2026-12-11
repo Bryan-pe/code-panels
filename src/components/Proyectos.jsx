@@ -14,7 +14,7 @@ function Proyectos(){
                     <Box sx={{display:'flex' ,justifyContent:'space-between', alignItems:'center', paddingBottom:'1%'}}>
                         <Typography component={Link} to="/Proyectos" sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem', minWidth:'170px', textDecoration:'none'}}>
                             <LaptopOutlinedIcon sx={{color:'#8a66b6'}}/>
-                            {' '}Proyectos destacados
+                            {' '}Proyectos
                         </Typography>
                         <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                             {categorias.map((cat) => (

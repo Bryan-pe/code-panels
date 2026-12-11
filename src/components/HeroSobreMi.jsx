@@ -1,11 +1,11 @@
 import {Box, Button, Typography, Container} from "@mui/material"
 import {Link} from 'react-router-dom'
 
-function SobreMi(){
+function HeroSobreMi(){
     return(
         <Box sx={{padding:'1% 1% 0 1%'}}>
             <Container maxWidth='xl' disableGutters sx={{display:'flex', flexDirection:{xs:'column', md:'row'}, justifyContent:'space-between', padding:0}}>
-                <Box sx={{justifyContent:'center', alignContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:{xs:'100%' ,md:'54%'}, width:'100%', padding:'1%', paddingLeft:'3%', marginBottom:{xs:'1%' ,md:'0'}, backgroundColor:'#f8ecfd'}}>
+                <Box sx={{justifyContent:'center', alignContent:'center', alignItems:'center', border:'solid 1px black', maxWidth:{xs:'100%' ,md:'54%'}, width:'100%', padding:'1%', paddingLeft:'3%', marginBottom:{xs:'1%' ,md:'0'}, backgroundColor:'#efddf8'}}>
                     <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'3rem'}}>
                         Sobre mí
                     </Typography>
@@ -25,4 +25,4 @@ function SobreMi(){
     )
 }
 
-export default SobreMi
+export default HeroSobreMi
