@@ -9,128 +9,150 @@ function MisHabilidades(){
         <Box sx={{padding:'1% 1% 0 1%'}}>
             <Container maxWidth='xl' disableGutters sx={{display:'flex', padding:0}}>
                 <Box sx={{border:'solid 1px black', width:'100%', padding:'1%', backgroundColor:'#f8ecfd'}}>
-                    <Box sx={{gap:'1%'}}>
-                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex', flexDirection:'column', marginBottom:'1%'}}>
-                            <Box>
-                                <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.4rem', paddingBottom:'1%'}}>
-                                    <MonitorOutlinedIcon sx={{color:'#8a66b6'}}/>
-                                    {' '}Frontend
-                                </Typography>
-                            </Box>
-                            <Box sx={{width:'100%', height:'100%'}}>
-                                <Grid container rowSpacing={1} columnSpacing={1}>
-                                    <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                        <Box component="img" src="/html.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
-                                        <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
-                                            <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>HTML</Typography>
-                                            <Typography sx={{color:'#3e2e66'}}>lorem ipsum dolor</Typography>
-                                        </Box>
-                                    </Grid>
-                                    <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                        <Box component="img" src="/css.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
-                                        <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
-                                            <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>CSS</Typography>
-                                            <Typography sx={{color:'#3e2e66'}}>lorem ipsum dolor</Typography>
-                                        </Box>
-                                    </Grid>
-                                    <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                        <Box component="img" src="/javascript.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
-                                        <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
-                                            <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>JavaScript</Typography>
-                                            <Typography sx={{color:'#3e2e66'}}>lorem ipsum dolor</Typography>
-                                        </Box>
-                                    </Grid>
-                                </Grid>
-                            </Box>
-                        </Box>
+                    <Box sx={{border:'solid 1px black', padding:'1%', marginBottom:'1%'}}>
+                        <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.4rem', paddingBottom:'1%'}}>
+                            <MonitorOutlinedIcon sx={{color:'#8a66b6'}}/>
+                            {' '}Frontend
+                        </Typography>
+                        <Grid container rowSpacing={1} columnSpacing={1}>
+                            <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
+                                <Box component="img" src="/html.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
+                                        HTML
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        lorem ipsum dolor
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                            <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
+                                <Box component="img" src="/css.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
+                                        CSS
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        lorem ipsum dolor
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                            <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
+                                <Box component="img" src="/javascript.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
+                                        JavaScript
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        lorem ipsum dolor
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                        </Grid>
+                    </Box>
 
-                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex', flexDirection:'column', marginBottom:'1%'}}>
-                            <Box>
-                                <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.4rem', paddingBottom:'1%'}}>
-                                    <StorageOutlinedIcon sx={{color:'#8a66b6'}}/>
-                                    {' '}Backend
-                                </Typography>
-                            </Box>
-                            <Box sx={{width:'100%', height:'100%'}}>
-                                <Grid container rowSpacing={1} columnSpacing={1}>
-                                    <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                        <Box component="img" src="/php.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
-                                        <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
-                                            <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>PHP</Typography>
-                                            <Typography sx={{color:'#3e2e66'}}>lorem ipsum dolor</Typography>
-                                        </Box>
-                                    </Grid>
-                                    <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                        <Box component="img" src="/node_js.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
-                                        <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
-                                            <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>Node.js</Typography>
-                                            <Typography sx={{color:'#3e2e66'}}>lorem ipsum dolor</Typography>
-                                        </Box>
-                                    </Grid>
-                                </Grid>
-                            </Box>
-                        </Box>
+                    <Box sx={{border:'solid 1px black', padding:'1%', marginBottom:'1%'}}>   
+                        <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.4rem', paddingBottom:'1%'}}>
+                            <StorageOutlinedIcon sx={{color:'#8a66b6'}}/>
+                            {' '}Backend
+                        </Typography>
+                        <Grid container rowSpacing={1} columnSpacing={1}>
+                            <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
+                                <Box component="img" src="/php.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
+                                        PHP
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        lorem ipsum dolor
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                            <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
+                                <Box component="img" src="/node_js.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
+                                        Node.js
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        lorem ipsum dolor
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                        </Grid>
+                    </Box>
 
-                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex', flexDirection:'column', marginBottom:'1%'}}>
-                            <Box>
-                                <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.4rem', paddingBottom:'1%'}}>
-                                    <DnsOutlinedIcon sx={{color:'#8a66b6'}}/>
-                                    {' '}Bases de Datos
-                                </Typography>
-                            </Box>
-                            <Box sx={{width:'100%', height:'100%'}}>
-                                <Grid container rowSpacing={1} columnSpacing={1}>
-                                    <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                        <Box component="img" src="/mysql.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
-                                        <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
-                                            <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>MySQL</Typography>
-                                            <Typography sx={{color:'#3e2e66'}}>lorem ipsum dolor</Typography>
-                                        </Box>
-                                    </Grid>
-                                    <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                        <Box component="img" src="/sqlite.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
-                                        <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
-                                            <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>SQLite</Typography>
-                                            <Typography sx={{color:'#3e2e66'}}>lorem ipsum dolor</Typography>
-                                        </Box>
-                                    </Grid>
-                                </Grid>
-                            </Box>
-                        </Box>
+                    <Box sx={{border:'solid 1px black', padding:'1%', marginBottom:'1%'}}>  
+                        <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.4rem', paddingBottom:'1%'}}>
+                            <DnsOutlinedIcon sx={{color:'#8a66b6'}}/>
+                            {' '}Bases de Datos
+                        </Typography>
+                        <Grid container rowSpacing={1} columnSpacing={1}>
+                            <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
+                                <Box component="img" src="/mysql.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
+                                        MySQL
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        lorem ipsum dolor
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                            <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
+                                <Box component="img" src="/sqlite.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
+                                        SQLite
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        lorem ipsum dolor
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                        </Grid>
+                    </Box>
 
-                        <Box sx={{border:'solid 1px black', width:'100%', height:'100%', padding:'1%', display:'flex', flexDirection:'column', marginBottom:'1%'}}>
-                            <Box>
-                                <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.4rem', paddingBottom:'1%'}}>
-                                    <BuildOutlinedIcon sx={{color:'#8a66b6'}}/>
-                                    {' '}Herramientas
-                                </Typography>
-                            </Box>
-                            <Box sx={{width:'100%', height:'100%'}}>
-                                <Grid container rowSpacing={1} columnSpacing={1}>
-                                    <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                        <Box component="img" src="/git.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
-                                        <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
-                                            <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>Git</Typography>
-                                            <Typography sx={{color:'#3e2e66'}}>lorem ipsum dolor</Typography>
-                                        </Box>
-                                    </Grid>
-                                    <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                        <Box component="img" src="/github.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
-                                        <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
-                                            <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>GitHub</Typography>
-                                            <Typography sx={{color:'#3e2e66'}}>lorem ipsum dolor</Typography>
-                                        </Box>
-                                    </Grid>
-                                    <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                        <Box component="img" src="/vs_code.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
-                                        <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
-                                            <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>VS</Typography>
-                                            <Typography sx={{color:'#3e2e66'}}>lorem ipsum dolor</Typography>
-                                        </Box>
-                                    </Grid>
-                                </Grid>
-                            </Box>
-                        </Box>
+                    <Box sx={{border:'solid 1px black', padding:'1%', marginBottom:'1%'}}> 
+                        <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.4rem', paddingBottom:'1%'}}>
+                            <BuildOutlinedIcon sx={{color:'#8a66b6'}}/>
+                            {' '}Herramientas
+                        </Typography>
+                        <Grid container rowSpacing={1} columnSpacing={1}>
+                            <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
+                                <Box component="img" src="/git.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
+                                        Git
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        lorem ipsum dolor
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                            <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
+                                <Box component="img" src="/github.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
+                                        GitHub
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        lorem ipsum dolor
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                            <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
+                                <Box component="img" src="/vs_code.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
+                                        VS
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        lorem ipsum dolor
+                                    </Typography>
+                                </Box>
+                            </Grid>
+                        </Grid>
                     </Box>
                 </Box>
             </Container>
