@@ -1,6 +1,4 @@
 import {Box, Typography, Container, Grid, Chip, Stack} from "@mui/material"
-import LaptopOutlinedIcon from '@mui/icons-material/LaptopOutlined';
-import {Link} from 'react-router-dom'
 import {useState} from "react";
 
 function MisProyectos(){
@@ -11,14 +9,10 @@ function MisProyectos(){
         <Box sx={{padding:'1% 1% 0 1%'}}>
             <Container maxWidth='xl' disableGutters sx={{display:'flex', padding:0}}>
                 <Box sx={{justifyContent:'center', alignItems:'center', border:'solid 1px black', width:'100%', padding:'1%', backgroundColor:'#f8ecfd'}}>
-                    <Box sx={{display:'flex' ,justifyContent:'space-between', alignItems:'center', paddingBottom:'1%'}}>
-                        <Typography component={Link} to="/Proyectos" sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem', minWidth:'170px', textDecoration:'none'}}>
-                            <LaptopOutlinedIcon sx={{color:'#8a66b6'}}/>
-                            {' '}Proyectos
-                        </Typography>
+                    <Box sx={{display:'flex', alignItems:'center', paddingBottom:'1%'}}>
                         <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                             {categorias.map((cat) => (
-                                <Chip label={cat} onClick={() => setCategoria(cat)} sx={{backgroundColor: categoria === cat ? '#8a66b6' : '#d7aff4', color: categoria === cat ? 'white' : '#3e2e66', fontWeight:'bold'}} />
+                                <Chip key={cat} label={cat} onClick={() => setCategoria(cat)} sx={{backgroundColor: categoria === cat ? '#8a66b6' : '#d7aff4', color: categoria === cat ? 'white' : '#3e2e66', fontWeight:'bold'}} />
                             ))} 
                         </Stack>
                     </Box>

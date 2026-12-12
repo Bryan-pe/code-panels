@@ -18,8 +18,8 @@ function Proyectos(){
                         </Typography>
                         <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                             {categorias.map((cat) => (
-                                <Chip label={cat} onClick={() => setCategoria(cat)} sx={{backgroundColor: categoria === cat ? '#8a66b6' : '#d7aff4', color: categoria === cat ? 'white' : '#3e2e66', fontWeight:'bold'}} />
-                            ))} 
+                                <Chip key={cat} label={cat} onClick={() => setCategoria(cat)} sx={{backgroundColor: categoria === cat ? '#8a66b6' : '#d7aff4', color: categoria === cat ? 'white' : '#3e2e66', fontWeight:'bold'}} />
+                            ))}
                         </Stack>
                     </Box>
                     <Grid container rowSpacing={1} columnSpacing={1}>
