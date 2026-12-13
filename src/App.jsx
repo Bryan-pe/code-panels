@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { HashRouter, Routes, Route } from 'react-router-dom'
 
 import Inicio from './pages/Inicio'
 import SobreMi from './pages/SobreMi'
@@ -7,14 +7,14 @@ import Habilidades from './pages/Habilidades'
 
 function App() {
   	return (
-		<BrowserRouter>
+		<HashRouter>
 			<Routes>
 				<Route path="/" element={<Inicio />} />
 				<Route path="/SobreMi" element={<SobreMi />} />
 				<Route path="/Proyectos" element={<Proyectos />} />
 				<Route path="/Habilidades" element={<Habilidades />} />
 			</Routes>
-		</BrowserRouter>
+		</HashRouter>
   	)
 }
 
