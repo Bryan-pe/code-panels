@@ -18,7 +18,7 @@ function HeroSobreMi(){
                     <Button component={Link} to="/Proyectos" sx={{backgroundColor:'#8a66b6', color:'white', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}, marginBottom:{xs:'10px' ,md:'0'}, marginRight:{xs:'10px' ,md:'0'}}}>Ver mis proyectos</Button>
                 </Box>
                 <Box sx={{border:'solid 1px black', maxWidth:{xs:'100%' ,md:'45%'}, width:'100%', backgroundColor:'#8a66b6'}}>
-                    <Box component="img" src="/desk.jpeg" sx={{width:'100%', height:'100%', padding:0}}></Box>
+                    <Box component="img" src={import.meta.env.BASE_URL + 'desk.jpeg'} sx={{width:'100%', height:'100%', padding:0}}></Box>
                 </Box>
             </Container>
         </Box>

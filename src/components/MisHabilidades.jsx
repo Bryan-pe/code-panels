@@ -16,7 +16,7 @@ function MisHabilidades(){
                         </Typography>
                         <Grid container rowSpacing={1} columnSpacing={1}>
                             <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                <Box component="img" src="/html.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box component="img" src={import.meta.env.BASE_URL + 'html.png'} alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
                                 <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
                                     <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
                                         HTML
@@ -27,7 +27,7 @@ function MisHabilidades(){
                                 </Box>
                             </Grid>
                             <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                <Box component="img" src="/css.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box component="img" src={import.meta.env.BASE_URL + 'css.png'} alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
                                 <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
                                     <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
                                         CSS
@@ -38,7 +38,7 @@ function MisHabilidades(){
                                 </Box>
                             </Grid>
                             <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                <Box component="img" src="/javascript.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box component="img" src={import.meta.env.BASE_URL + 'javascript.png'} alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
                                 <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
                                     <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
                                         JavaScript
@@ -58,7 +58,7 @@ function MisHabilidades(){
                         </Typography>
                         <Grid container rowSpacing={1} columnSpacing={1}>
                             <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                <Box component="img" src="/php.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box component="img" src={import.meta.env.BASE_URL + 'php.png'} alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
                                 <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
                                     <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
                                         PHP
@@ -69,7 +69,7 @@ function MisHabilidades(){
                                 </Box>
                             </Grid>
                             <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                <Box component="img" src="/node_js.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box component="img" src={import.meta.env.BASE_URL + 'node_js.png'} alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
                                 <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
                                     <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
                                         Node.js
@@ -89,7 +89,7 @@ function MisHabilidades(){
                         </Typography>
                         <Grid container rowSpacing={1} columnSpacing={1}>
                             <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                <Box component="img" src="/mysql.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box component="img" src={import.meta.env.BASE_URL + 'mysql.png'} alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
                                 <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
                                     <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
                                         MySQL
@@ -100,7 +100,7 @@ function MisHabilidades(){
                                 </Box>
                             </Grid>
                             <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                <Box component="img" src="/sqlite.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box component="img" src={import.meta.env.BASE_URL + 'sqlite.png'} alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
                                 <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
                                     <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
                                         SQLite
@@ -120,7 +120,7 @@ function MisHabilidades(){
                         </Typography>
                         <Grid container rowSpacing={1} columnSpacing={1}>
                             <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                <Box component="img" src="/git.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box component="img" src={import.meta.env.BASE_URL + 'git.png'} alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
                                 <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
                                     <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
                                         Git
@@ -131,7 +131,7 @@ function MisHabilidades(){
                                 </Box>
                             </Grid>
                             <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                <Box component="img" src="/github.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box component="img" src={import.meta.env.BASE_URL + 'github.png'} alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
                                 <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
                                     <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
                                         GitHub
@@ -142,7 +142,7 @@ function MisHabilidades(){
                                 </Box>
                             </Grid>
                             <Grid size={{xs:12, md:6}} sx={{border:'solid 1px black', display:'flex', alignItems:'center', gap:'3%', padding:'1%', backgroundColor:'#efddf8'}}>
-                                <Box component="img" src="/vs_code.png" alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
+                                <Box component="img" src={import.meta.env.BASE_URL + 'vs_code.png'} alt="" sx={{width:'100%', maxWidth:'100px', height:'auto', objectFit:'contain'}}></Box>
                                 <Box sx={{display:"flex", flexDirection:'column', gap:'5px'}}>
                                     <Typography sx={{color:'#3e2e66', fontWeight:'bold'}}>
                                         VS

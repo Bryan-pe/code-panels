@@ -17,7 +17,6 @@ function Navbar(){
                         <Button component={Link} to="/SobreMi" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Sobre mi</Button>
                         <Button component={Link} to="/Proyectos" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Proyectos</Button>
                         <Button component={Link} to="/Habilidades" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Habilidades</Button>
-                        <Button href="#Contacto" sx={{color: '#fff', borderRadius:4, "&:hover":{backgroundColor:'#6550a0'}}}>Contacto</Button>
                     </Box>
                 </Toolbar>
             </Container>
