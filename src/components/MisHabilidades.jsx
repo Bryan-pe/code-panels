@@ -22,7 +22,7 @@ function MisHabilidades(){
                                         HTML
                                     </Typography>
                                     <Typography sx={{color:'#3e2e66'}}>
-                                        lorem ipsum dolor
+                                        Estructuro páginas, formularios y tablas
                                     </Typography>
                                 </Box>
                             </Grid>
@@ -33,7 +33,7 @@ function MisHabilidades(){
                                         CSS
                                     </Typography>
                                     <Typography sx={{color:'#3e2e66'}}>
-                                        lorem ipsum dolor
+                                        Diseño tarjetas y adapto las páginas a distintos tamaños de pantalla
                                     </Typography>
                                 </Box>
                             </Grid>
@@ -44,7 +44,7 @@ function MisHabilidades(){
                                         JavaScript
                                     </Typography>
                                     <Typography sx={{color:'#3e2e66'}}>
-                                        lorem ipsum dolor
+                                        Creo filtros, valido formularios y consulto APIs
                                     </Typography>
                                 </Box>
                             </Grid>
@@ -64,7 +64,7 @@ function MisHabilidades(){
                                         PHP
                                     </Typography>
                                     <Typography sx={{color:'#3e2e66'}}>
-                                        lorem ipsum dolor
+                                        Proceso formularios, manejo sesiones y conecto aplicaciones a bases de datos
                                     </Typography>
                                 </Box>
                             </Grid>
@@ -75,7 +75,7 @@ function MisHabilidades(){
                                         Node.js
                                     </Typography>
                                     <Typography sx={{color:'#3e2e66'}}>
-                                        lorem ipsum dolor
+                                        Ejecuto proyectos de JavaScript y gestiono dependencias con npm
                                     </Typography>
                                 </Box>
                             </Grid>
@@ -95,7 +95,7 @@ function MisHabilidades(){
                                         MySQL
                                     </Typography>
                                     <Typography sx={{color:'#3e2e66'}}>
-                                        lorem ipsum dolor
+                                        Diseño tablas relacionadas y escribo consultas para registrar y consultar datos
                                     </Typography>
                                 </Box>
                             </Grid>
@@ -106,7 +106,7 @@ function MisHabilidades(){
                                         SQLite
                                     </Typography>
                                     <Typography sx={{color:'#3e2e66'}}>
-                                        lorem ipsum dolor
+                                        Uso una base de datos local para guardar y consultar información
                                     </Typography>
                                 </Box>
                             </Grid>
@@ -126,7 +126,7 @@ function MisHabilidades(){
                                         Git
                                     </Typography>
                                     <Typography sx={{color:'#3e2e66'}}>
-                                        lorem ipsum dolor
+                                        Registro los cambios de mi código con commits
                                     </Typography>
                                 </Box>
                             </Grid>
@@ -137,7 +137,7 @@ function MisHabilidades(){
                                         GitHub
                                     </Typography>
                                     <Typography sx={{color:'#3e2e66'}}>
-                                        lorem ipsum dolor
+                                        Alojo y comparto código en repositorios
                                     </Typography>
                                 </Box>
                             </Grid>
@@ -148,7 +148,7 @@ function MisHabilidades(){
                                         VS
                                     </Typography>
                                     <Typography sx={{color:'#3e2e66'}}>
-                                        lorem ipsum dolor
+                                        Edito código y ejecuto comandos en la terminal integrada
                                     </Typography>
                                 </Box>
                             </Grid>

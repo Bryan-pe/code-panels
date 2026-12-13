@@ -3,7 +3,7 @@ import {useState} from "react";
 
 function MisProyectos(){
     const [categoria, setCategoria] = useState("Todo");
-    const categorias = ['Todo','HTML','CSS','JavaScript','PHP','MySQL','React','MUI','Linux','Ubuntu','VM'];
+    const categorias = ['Todo','HTML','CSS','JavaScript','PHP','MySQL','React','MUI','Linux','Ubuntu','VM','UML'];
     
     return(
         <Box sx={{padding:'1% 1% 0 1%'}}>
@@ -106,6 +106,79 @@ function MisProyectos(){
                                         <Chip label='Linux' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
                                         <Chip label='Ubuntu' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
                                         <Chip label='VM' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                    </Stack>
+                                </Box>
+                            </Grid>
+                        )}
+
+                        {['Todo','UML'].includes(categoria) && (
+                            <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
+                                <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
+                                <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
+                                    <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
+                                        <Chip label='Diseño' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
+                                        <Chip label='Escolar' sx={{backgroundColor:'#ffb3d6', color:'#3e2e66', fontWeight:'bold'}} />
+                                    </Stack>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem'}}>
+                                        Diseño de un sistema de autocobro
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        Preparé historias de usuario y diagramas UML para representar el proceso de compra en una caja de autocobro, 
+                                            desde el escaneo de los productos hasta el pago
+                                    </Typography>
+                                    <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
+                                        <Chip label='UML' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                    </Stack>
+                                </Box>
+                            </Grid>
+                        )}
+
+                        {['Todo','PHP','MySQL','JavaScript'].includes(categoria) && (
+                            <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
+                                <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
+                                <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
+                                    <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
+                                        <Chip label='Web' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
+                                        <Chip label='Diseño' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
+                                        <Chip label='Escolar' sx={{backgroundColor:'#ffb3d6', color:'#3e2e66', fontWeight:'bold'}} />
+                                    </Stack>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem'}}>
+                                        Diseño de servicio de consulta de calificaciones
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        Diseñé el contrato de un servicio para consultar una calificación. Definí qué datos recibe, qué devuelve y 
+                                            cómo responde a una solicitud autorizada o rechazada
+                                    </Typography>
+                                    <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
+                                        <Chip label='PHP' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                        <Chip label='MySQL' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                        <Chip label='JavaScript' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                    </Stack>
+                                </Box>
+                            </Grid>
+                        )}
+
+                        {['Todo','HTML','CSS','PHP','MySQL'].includes(categoria) && (
+                            <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
+                                <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
+                                <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
+                                    <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
+                                        <Chip label='Web' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
+                                        <Chip label='Bases de datos' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
+                                        <Chip label='Escolar' sx={{backgroundColor:'#ffb3d6', color:'#3e2e66', fontWeight:'bold'}} />
+                                    </Stack>
+                                    <Typography sx={{color:'#3e2e66', fontWeight:'bold', fontSize:'1.8rem'}}>
+                                        Pagina para administracion de gimnacio
+                                    </Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        Pagina web para registrar, consultar y gestionar la informacion de socios, pagos, membresias y registrar 
+                                            entradas y salidas con operaciones basicas en base de datos
+                                    </Typography>
+                                    <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
+                                        <Chip label='PHP' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                        <Chip label='MySQL' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                        <Chip label='HTML' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
+                                        <Chip label='CSS' sx={{backgroundColor:'#d7aff4', color:'#3e2e66', fontWeight:'bold'}} />
                                     </Stack>
                                 </Box>
                             </Grid>
