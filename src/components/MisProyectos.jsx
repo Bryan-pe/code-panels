@@ -19,7 +19,7 @@ function MisProyectos(){
                     <Grid container rowSpacing={1} columnSpacing={1}>
                         {['Todo','HTML','CSS','JavaScript'].includes(categoria) && (
                             <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
-                                <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
+                                <Box component="img" src="/poke.png" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
                                 <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
                                     <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                         <Chip label='Web' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
@@ -42,7 +42,7 @@ function MisProyectos(){
 
                         {['Todo','HTML','CSS','PHP','MySQL'].includes(categoria) && (
                             <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
-                                <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
+                                <Box component="img" src="/car.png" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
                                 <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
                                     <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                         <Chip label='Web' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
@@ -67,7 +67,7 @@ function MisProyectos(){
 
                         {['Todo','React','MUI','JavaScript'].includes(categoria) && (
                             <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
-                                <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
+                                <Box component="img" src="/porta.png" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
                                 <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
                                     <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                         <Chip label='Web' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
@@ -90,7 +90,7 @@ function MisProyectos(){
 
                         {['Todo','Linux','Ubuntu','VM'].includes(categoria) && (
                             <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
-                                <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
+                                <Box component="img" src="/server.png" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
                                 <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
                                     <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                         <Chip label='Servidor' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
@@ -113,7 +113,7 @@ function MisProyectos(){
 
                         {['Todo','UML'].includes(categoria) && (
                             <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
-                                <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
+                                <Box component="img" src="/wasu.jpeg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
                                 <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
                                     <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                         <Chip label='Diseño' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />
@@ -160,7 +160,7 @@ function MisProyectos(){
 
                         {['Todo','HTML','CSS','PHP','MySQL'].includes(categoria) && (
                             <Grid size={6} sx={{border:'solid 1px black', display:{xs:'block', md:'flex'}, alignItems:'center', gap:'3%', padding:'1%'}}>
-                                <Box component="img" src="/yui.jpg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
+                                <Box component="img" src="/hu_tao.jpeg" alt='Yui hamburger' sx={{width:'100%', maxWidth:{xs:'300px', md:'200px'}, height:'auto', objectFit:'cover', borderRadius:'10px'}}></Box>
                                 <Box sx={{display:'flex', flexDirection:'column', gap:'5px'}}>
                                     <Stack direction="row" spacing={1} useFlexGap sx={{flexWrap:'wrap'}}>
                                         <Chip label='Web' sx={{backgroundColor:'#8a66b6', color:'white', fontWeight:'bold'}} />

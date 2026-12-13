@@ -1,4 +1,3 @@
-/*import {Box} from "@mui/material"*/
 import Navbar from "../components/Navbar"
 import Hero from "../components/HeroHabilidades"
 import MisHabilidades from "../components/MisHabilidades"
@@ -14,17 +13,6 @@ function Habilidades() {
             <Contacto />
             <Footer />
         </>
-        /*<Box sx={{minHeight:'100vh', display:'flex', flexDirection:'column'}}>
-            <Navbar />
-
-            <Box component="main" sx={{flexGrow:1}}>
-                <Hero />
-                <MisHabilidades />
-                <Contacto />
-            </Box>
-
-            <Footer />
-        </Box>*/
     )
 }
 export default Habilidades
