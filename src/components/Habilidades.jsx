@@ -26,15 +26,21 @@ function Habilidades(){
                             <Box sx={{width:'100%', height:'100%', padding:'1%', display:'flex', backgroundColor:'#efddf8', marginBottom:{xs:'1%' ,md:'0'}}}>
                                 <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                     <Box component="img" src={import.meta.env.BASE_URL + 'html.png'} alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
-                                    <Typography sx={{color:'#3e2e66'}}>HTML</Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        HTML
+                                    </Typography>
                                 </Box>
                                 <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                     <Box component="img" src={import.meta.env.BASE_URL + 'css.png'} alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
-                                    <Typography sx={{color:'#3e2e66'}}>CSS</Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        CSS
+                                    </Typography>
                                 </Box>
                                 <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                     <Box component="img" src={import.meta.env.BASE_URL + 'javascript.png'} alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
-                                    <Typography sx={{color:'#3e2e66'}}>JavaScript</Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        JavaScript
+                                    </Typography>
                                 </Box>
                             </Box>
                         </Box>
@@ -49,11 +55,15 @@ function Habilidades(){
                             <Box sx={{width:'100%', height:'100%', padding:'1%', display:'flex', backgroundColor:'#efddf8', marginBottom:{xs:'1%' ,md:'0'}}}>
                                 <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                     <Box component="img" src={import.meta.env.BASE_URL + 'php.png'} alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
-                                    <Typography sx={{color:'#3e2e66'}}>PHP</Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        PHP
+                                    </Typography>
                                 </Box>
                                 <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                     <Box component="img" src={import.meta.env.BASE_URL + 'node_js.png'} alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
-                                    <Typography sx={{color:'#3e2e66'}}>Node.js</Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        Node.js
+                                    </Typography>
                                 </Box>
                             </Box>
                         </Box>
@@ -68,11 +78,15 @@ function Habilidades(){
                             <Box sx={{width:'100%', height:'100%', padding:'1%', display:'flex', backgroundColor:'#efddf8', marginBottom:{xs:'1%' ,md:'0'}}}>
                                 <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                     <Box component="img" src={import.meta.env.BASE_URL + 'mysql.png'} alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
-                                    <Typography sx={{color:'#3e2e66'}}>MySQL</Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        MySQL
+                                    </Typography>
                                 </Box>
                                 <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                     <Box component="img" src={import.meta.env.BASE_URL + 'sqlite.png'} alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
-                                    <Typography sx={{color:'#3e2e66'}}>SQLite</Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        SQLite
+                                    </Typography>
                                 </Box>
                             </Box>
                         </Box>
@@ -87,15 +101,21 @@ function Habilidades(){
                             <Box sx={{width:'100%', height:'100%', padding:'1%', display:'flex', backgroundColor:'#efddf8', marginBottom:{xs:'1%' ,md:'0'}}}>
                                 <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                     <Box component="img" src={import.meta.env.BASE_URL + 'git.png'} alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
-                                    <Typography sx={{color:'#3e2e66'}}>Git</Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        Git
+                                    </Typography>
                                 </Box>
                                 <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                     <Box component="img" src={import.meta.env.BASE_URL + 'github.png'} alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
-                                    <Typography sx={{color:'#3e2e66'}}>GitHub</Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        GitHub
+                                    </Typography>
                                 </Box>
                                 <Box sx={{display:"flex", flexDirection:'column', alignItems:'center', textAlign:'center', width:'100%', height:'100%', padding:'1%'}}>
                                     <Box component="img" src={import.meta.env.BASE_URL + 'vs_code.png'} alt="" sx={{width:50, height:50, objectFit:'contain'}}></Box>
-                                    <Typography sx={{color:'#3e2e66'}}>VS</Typography>
+                                    <Typography sx={{color:'#3e2e66'}}>
+                                        VS
+                                    </Typography>
                                 </Box>
                             </Box>
                         </Box>

@@ -1,5 +1,4 @@
 import { HashRouter, Routes, Route } from 'react-router-dom'
-
 import Inicio from './pages/Inicio'
 import SobreMi from './pages/SobreMi'
 import Proyectos from './pages/Proyectos'

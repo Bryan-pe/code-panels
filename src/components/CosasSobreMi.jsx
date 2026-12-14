@@ -55,7 +55,6 @@ function CosasSobreMi(){
                                     codigos no agrego muchos comentarios y luego ya no se que hace cada parte.
                             </Typography>
                         </Grid>
-
                     </Grid>
                 </Box>
             </Container>
